@@ -227,6 +227,7 @@
       <label class="chip"><input type="radio" name="instalacion" value="GV (Llanta sin instalar)">GV (Llanta sin instalar)</label>
       <label class="chip"><input type="radio" name="instalacion" value="AGS (Aguascalientes)">AGS (Aguascalientes)</label>
       <label class="chip"><input type="radio" name="instalacion" value="CGZ (Ciudad Guzmán)">CGZ (Ciudad Guzmán)</label>
+      <label class="chip"><input type="radio" name="instalacion" value="ML (Mercado Libre)">ML (Mercado Libre)</label>
     </div>
   </section>
 
@@ -268,6 +269,7 @@
       <label class="chip"><input type="radio" name="forma-pago" value="Tarjeta crédito">Tarjeta crédito</label>
       <label class="chip"><input type="radio" name="forma-pago" value="Transferencia">Transferencia</label>
       <label class="chip"><input type="radio" name="forma-pago" value="Efectivo">Efectivo</label>
+      <label class="chip"><input type="radio" name="forma-pago" value="Dinero electrónico">Dinero electrónico</label>
     </div>
   </section>
 
@@ -290,9 +292,18 @@
     </div>
   </section>
 
-  <!-- 7. OBSERVACIONES -->
+  <!-- 8. FACTURA IMPRESA -->
   <section>
-    <div class="section-title"><span class="n">8</span>Observaciones</div>
+    <div class="section-title"><span class="n">8</span>¿Factura impresa?</div>
+    <div class="chip-group" data-group="impresa">
+      <label class="chip"><input type="radio" name="impresa" value="Sí, impresa (2 copias)">Sí, impresa (2 copias)</label>
+      <label class="chip"><input type="radio" name="impresa" value="No requiere impresión">No requiere impresión</label>
+    </div>
+  </section>
+
+  <!-- 9. OBSERVACIONES -->
+  <section>
+    <div class="section-title"><span class="n">9</span>Observaciones</div>
     <textarea id="observaciones" class="obs-box" placeholder="Notas adicionales..."></textarea>
   </section>
 
